@@ -40,21 +40,19 @@ header{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1p
 nav{display:flex;gap:30px}
 nav a{font-size:13px;font-weight:500;letter-spacing:.06em;text-decoration:none;color:var(--ink-soft);padding-bottom:3px;border-bottom:1px solid transparent}
 nav a:hover{color:var(--ink);border-bottom-color:var(--gold)}
-.reserve-link{font-size:13px;font-weight:600;letter-spacing:.06em;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--gold);padding-bottom:3px;white-space:nowrap}
-.reserve-link:hover{color:var(--gold)}
 .hamburger{display:none;background:none;border:0;font-size:24px;color:var(--ink);cursor:pointer;padding:6px}
 .mobile-nav{display:none}
 @media (max-width:900px){
-  nav,.reserve-link{display:none}
+  nav{display:none}
   .hamburger{display:block}
   .mobile-nav{display:none;flex-direction:column;background:var(--paper);border-bottom:1px solid var(--line);padding:4px 28px 16px}
   .mobile-nav.open{display:flex}
   .mobile-nav a{padding:13px 0;border-top:1px solid var(--line);font-weight:500;text-decoration:none;font-size:15px}
 }
 
-/* hero — full-bleed real photo, flat dark overlay, no gradient */
+/* hero — full-bleed real food photo, flat dark overlay, no gradient */
 .hero{position:relative;background:var(--green-2);color:#fff;min-height:88vh;display:flex;align-items:flex-end}
-.hero img.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero img.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 68%}
 .hero-scrim{position:absolute;inset:0;background:rgba(11,19,14,.52)}
 .hero-content{position:relative;width:100%;padding:0 0 72px}
 .hero-eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-soft);font-weight:600}
@@ -81,7 +79,7 @@ nav a:hover{color:var(--ink);border-bottom-color:var(--gold)}
 .intro-stats b{display:block;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:32px;line-height:1.1}
 .intro-stats span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;line-height:1.5;display:block;margin-top:6px}
 
-/* menu — editorial price list */
+/* menu — editorial price list, every dish with its real photo */
 .menu{padding:0 0 96px}
 .menu-head{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:end;margin-bottom:56px}
 .menu-head h2{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:clamp(34px,3.6vw,52px);line-height:1.08;letter-spacing:-.01em;margin-top:16px}
@@ -91,7 +89,9 @@ nav a:hover{color:var(--ink);border-bottom-color:var(--gold)}
 .menu-group{margin-bottom:44px}
 .menu-group:last-child{margin-bottom:0}
 .menu-group h3{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600;padding-bottom:12px;border-bottom:1px solid var(--ink);margin-bottom:6px}
-.dish-row{padding:20px 0 18px;border-bottom:1px solid var(--line)}
+.dish-row{display:grid;grid-template-columns:132px 1fr;gap:20px;padding:20px 0 18px;border-bottom:1px solid var(--line);align-items:start}
+.dish-row>*{min-width:0}
+.dish-thumb img{width:132px;height:102px;object-fit:cover;object-position:center}
 .dish-top{display:flex;align-items:baseline;gap:12px}
 .dish-top h4{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:23px;line-height:1.2;letter-spacing:-.01em}
 .dish-top .bn{font-size:17px;color:var(--gold);font-weight:600;white-space:nowrap}
@@ -101,6 +101,7 @@ nav a:hover{color:var(--ink);border-bottom-color:var(--gold)}
 .menu-photo img{width:100%;height:640px;object-fit:cover;object-position:center 30%}
 .menu-note{margin-top:28px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);line-height:1.7}
 .menu-note b{color:var(--ink)}
+.menu-note:first-child{margin-top:0;padding-top:0;border-top:0}
 
 /* photo essay — asymmetric */
 .essay{padding:0 0 96px}
@@ -162,15 +163,13 @@ nav a:hover{color:var(--ink);border-bottom-color:var(--gold)}
 .contact-row a,.contact-row span.val{font-size:16px;font-weight:500;text-decoration:none;color:var(--ink)}
 .contact-row a:hover{color:var(--gold)}
 .contact-row .sub{display:block;font-size:13.5px;color:var(--muted);margin-top:3px;font-weight:400}
-.reserve-panel{background:var(--green);color:#f0ead6;padding:44px 40px}
-.reserve-panel .eyebrow{color:var(--gold-soft)}
-.reserve-panel h3{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:32px;line-height:1.15;margin:14px 0 16px;color:#fff}
-.reserve-panel h3 em{font-style:italic;color:var(--gold-soft)}
-.reserve-panel p{font-size:15px;line-height:1.75;color:#d8d0b6;margin-bottom:26px}
-.reserve-panel .phone{display:block;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:30px;color:#fff;text-decoration:none;letter-spacing:-.01em;border-bottom:1px solid var(--gold-soft);padding-bottom:14px;margin-bottom:20px}
-.reserve-panel .phone:hover{color:var(--gold-soft)}
-.reserve-panel .quiet-link{font-size:14px;font-weight:600;color:#efe9d6;text-decoration:none;border-bottom:1px solid var(--gold-soft);padding-bottom:3px}
-.reserve-panel small{display:block;margin-top:26px;font-size:12.5px;color:#a89e7f;line-height:1.6}
+.counter-panel{background:var(--green);color:#f0ead6;padding:44px 40px}
+.counter-panel .eyebrow{color:var(--gold-soft)}
+.counter-panel h3{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:32px;line-height:1.15;margin:14px 0 16px;color:#fff}
+.counter-panel h3 em{font-style:italic;color:var(--gold-soft)}
+.counter-panel p{font-size:15px;line-height:1.75;color:#d8d0b6;margin-bottom:26px}
+.counter-panel .quiet-link{font-size:14px;font-weight:600;color:#efe9d6;text-decoration:none;border-bottom:1px solid var(--gold-soft);padding-bottom:3px}
+.counter-panel small{display:block;margin-top:26px;font-size:12.5px;color:#a89e7f;line-height:1.6}
 
 /* footer */
 footer{background:var(--green-2);color:#b3a988;padding:64px 0 34px;font-size:14px}
@@ -200,13 +199,15 @@ footer a:hover{color:#fff}
   .branch-row{grid-template-columns:1fr;gap:6px;padding:20px 0}
   .branch-row .hours{text-align:left}
   .contact-row{grid-template-columns:100px 1fr}
-  .reserve-panel{padding:34px 28px}
+  .counter-panel{padding:34px 28px}
 }
 @media (max-width:560px){
   .hero h1{font-size:44px}
   .hero p{font-size:16px}
   .hero-meta span{font-size:11px;padding:0 10px}
   .intro-stats b{font-size:26px}
+  .dish-row{grid-template-columns:96px 1fr;gap:14px}
+  .dish-thumb img{width:96px;height:76px}
   .dish-top{flex-wrap:wrap}
   .dish-top .dots{display:none}
   .reviews .big{font-size:56px}
@@ -227,7 +228,6 @@ footer a:hover{color:#fff}
       <a href="#reviews">Reviews</a>
       <a href="#visit">Visit Us</a>
     </nav>
-    <a class="reserve-link" href="tel:+8801761152939">Reserve — 01761 152939</a>
     <button class="hamburger" aria-label="Menu" onclick="document.getElementById('mnav').classList.toggle('open')">☰</button>
   </div>
   <div class="mobile-nav" id="mnav">
@@ -236,12 +236,11 @@ footer a:hover{color:#fff}
     <a href="#branches" onclick="document.getElementById('mnav').classList.remove('open')">Branches</a>
     <a href="#reviews" onclick="document.getElementById('mnav').classList.remove('open')">Reviews</a>
     <a href="#visit" onclick="document.getElementById('mnav').classList.remove('open')">Visit Us</a>
-    <a href="tel:+8801761152939" onclick="document.getElementById('mnav').classList.remove('open')">Call to Reserve</a>
   </div>
 </header>
 
 <section class="hero">
-  <img class="hero-photo" src="assets/hero-outdoor-night.jpg" alt="Panshi's outdoor seating area at night, Sylhet">
+  <img class="hero-photo" src="assets/hero-table-spread.jpg" alt="A table spread at Panshi — naan, curries and chutneys on Panshi's own plates">
   <div class="hero-scrim"></div>
   <div class="hero-content">
     <div class="wrap">
@@ -287,58 +286,129 @@ footer a:hover{color:#fff}
         <div class="eyebrow">From the counter</div>
         <h2>What Sylhet<br>comes back <em>for.</em></h2>
       </div>
-      <p>A long counter of prepared curries — fish, beef, mutton, chicken, duck, vegetables and dal — served with rice, the way it has always been done here. Shatkora Beef and Haash Bhuna lead the counter: the two dishes every guide to Sylhet food names first.</p>
+      <p>A long counter of prepared curries — fish, beef, mutton, chicken, duck, vegetables and dal — served with rice, the way it has always been done here. Shatkora Beef and Haash Bhuna lead the counter: the two dishes every guide to Sylhet food names first. Every dish below is a real photo of Panshi's own food.</p>
     </div>
     <div class="menu-grid">
       <div>
         <div class="menu-group">
           <h3>Rice &amp; Biryani</h3>
           <div class="dish-row">
-            <div class="dish-top"><h4>Chicken Biryani</h4><span class="bn">চিকেন বিরিয়ানি</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
-            <p>Basmati rice, chicken leg, boiled egg — biryani the way Sylhet orders it, served on Panshi's own plate.</p>
+            <div class="dish-thumb"><img src="assets/dish-biryani.jpg" alt="Chicken Biryani on a Panshi plate" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Chicken Biryani</h4><span class="bn">চিকেন বিরিয়ানি</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Basmati rice, chicken leg, boiled egg — biryani the way Sylhet orders it, served on Panshi's own plate.</p>
+            </div>
           </div>
           <div class="dish-row">
-            <div class="dish-top"><h4>Beef Akhni</h4><span class="bn">বিফ আখনি</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
-            <p>Spiced rice with beef, cucumber and salad — akhni is the other rice dish Sylhet swears by.</p>
+            <div class="dish-thumb"><img src="assets/dish-beef-akhni.jpg" alt="Beef Akhni — spiced rice with beef" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Beef Akhni</h4><span class="bn">বিফ আখনি</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Spiced rice with beef, cucumber and salad — akhni is the other rice dish Sylhet swears by.</p>
+            </div>
+          </div>
+          <div class="dish-row">
+            <div class="dish-thumb"><img src="assets/dish-mutton-akhni.jpg" alt="Mutton Akhni — rice mound with mutton" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Mutton Akhni</h4><span class="bn">মাটন আখনি</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Rice mound with mutton and fried onions — akhni, the Sylheti way.</p>
+            </div>
           </div>
         </div>
         <div class="menu-group">
           <h3>Signature — Slow-Cooked</h3>
           <div class="dish-row">
-            <div class="dish-top"><h4>Haash Bhuna</h4><span class="bn">হাঁস ভুনা</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
-            <p>Deshi hasher mangsho — slow-braised country duck curry, one of the two dishes every guide to Sylhet food names first.</p>
+            <div class="dish-thumb"><img src="assets/dish-duck.jpg" alt="Haash Bhuna — deshi duck curry in a bowl" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Haash Bhuna</h4><span class="bn">হাঁস ভুনা</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Deshi hasher mangsho — slow-braised country duck curry, one of the two dishes every guide to Sylhet food names first.</p>
+            </div>
           </div>
           <div class="dish-row">
-            <div class="dish-top"><h4>Mutton Korma</h4><span class="bn">মাটন কোরমা</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
-            <p>Green korma with mutton and potato — creamy, mild, and made for tearing paratha into.</p>
+            <div class="dish-thumb"><img src="assets/dish-mutton-korma.jpg" alt="Mutton Korma — green korma with mutton and potato" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Mutton Korma</h4><span class="bn">মাটন কোরমা</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Green korma with mutton and potato — creamy, mild, and made for tearing paratha into.</p>
+            </div>
           </div>
           <div class="dish-row">
-            <div class="dish-top"><h4>Nehari</h4><span class="bn">নেহারি</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
-            <p>Slow-cooked beef shank in rich red gravy — the morning dish, served all day.</p>
+            <div class="dish-thumb"><img src="assets/dish-nehari.jpg" alt="Nehari — slow-cooked beef shank in rich red gravy" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Nehari</h4><span class="bn">নেহারি</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Slow-cooked beef shank in rich red gravy — the morning dish, served all day.</p>
+            </div>
+          </div>
+          <div class="dish-row">
+            <div class="dish-thumb"><img src="assets/dish-khasir-paya.jpg" alt="Khasir Paya — goat trotters in dark spicy gravy" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Khasir Paya</h4><span class="bn">খাসির পায়া</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Goat trotters in dark spicy gravy — slow, rich, and worth the wait.</p>
+            </div>
+          </div>
+          <div class="dish-row">
+            <div class="dish-thumb"><img src="assets/dish-deshi-morog.jpg" alt="Deshi Morog — country-chicken curry in a bowl" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Deshi Morog</h4><span class="bn">দেশি মোরগ</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Country-chicken curry in a bowl — the home-style bird, slow-cooked.</p>
+            </div>
           </div>
         </div>
         <div class="menu-group">
           <h3>From the Grill</h3>
           <div class="dish-row">
-            <div class="dish-top"><h4>Chicken Tikka</h4><span class="bn">চিকেন টিক্কা</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
-            <p>Charred chicken tikka off the grill — the skewers travellers write home about.</p>
+            <div class="dish-thumb"><img src="assets/dish-tikka.jpg" alt="Chicken Tikka — charred grilled chicken" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Chicken Tikka</h4><span class="bn">চিকেন টিক্কা</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Charred chicken tikka off the grill — the skewers travellers write home about.</p>
+            </div>
+          </div>
+          <div class="dish-row">
+            <div class="dish-thumb"><img src="assets/dish-chicken-chap.jpg" alt="Chicken Chap — grilled chicken chap on a Panshi plate" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Chicken Chap</h4><span class="bn">চিকেন চাপ</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Grilled chicken chap on Panshi's own plate — charred at the edges, soft inside.</p>
+            </div>
+          </div>
+          <div class="dish-row">
+            <div class="dish-thumb"><img src="assets/dish-seekh-kebab.jpg" alt="Beef seekh kebab on a Panshi plate" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Beef Seekh Kebab</h4><span class="bn">বিফ শিক কাবাব</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Beef seekh kebab on a Panshi plate — off the fire, with naan.</p>
+            </div>
           </div>
         </div>
         <div class="menu-group">
           <h3>From the River</h3>
           <div class="dish-row">
-            <div class="dish-top"><h4>Boal Maach</h4><span class="bn">বোয়াল মাছ</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
-            <p>Boal fish steak from the river — freshwater fish is half the Panshi counter.</p>
+            <div class="dish-thumb"><img src="assets/dish-boal.jpg" alt="Boal Maach — boal fish steak on a Panshi plate" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Boal Maach</h4><span class="bn">বোয়াল মাছ</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Boal fish steak from the river — freshwater fish is half the Panshi counter.</p>
+            </div>
           </div>
           <div class="dish-row">
-            <div class="dish-top"><h4>Chingri Maach</h4><span class="bn">চিংড়ি মাছ</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
-            <p>Large prawns in curry — the river's best, on the plate Sylhet knows.</p>
+            <div class="dish-thumb"><img src="assets/dish-chingri.jpg" alt="Chingri Maach — large prawns in curry" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Chingri Maach</h4><span class="bn">চিংড়ি মাছ</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Large prawns in curry — the river's best, on the plate Sylhet knows.</p>
+            </div>
+          </div>
+          <div class="dish-row">
+            <div class="dish-thumb"><img src="assets/dish-air.jpg" alt="Air Maach — two air fish steaks in curry" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Air Maach</h4><span class="bn">আইড় মাছ</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Two air fish steaks in curry — river fish, cooked the Sylheti way.</p>
+            </div>
+          </div>
+          <div class="dish-row">
+            <div class="dish-thumb"><img src="assets/dish-pabda.jpg" alt="Pabda Maach — pabda fish in curry with green chillies" loading="lazy"></div>
+            <div>
+              <div class="dish-top"><h4>Pabda Maach</h4><span class="bn">পাবদা মাছ</span><span class="dots"></span><span class="price">Price on enquiry</span></div>
+              <p>Pabda fish in curry with green chillies — small fish, big flavour.</p>
+            </div>
           </div>
         </div>
       </div>
       <div class="menu-photo">
-        <img src="assets/dish-biryani.jpg" alt="Chicken biryani on a Panshi plate" loading="lazy">
-        <p class="caption"><b>Above —</b> Chicken Biryani, on Panshi's own plate. A real photo from the restaurant's Facebook page.</p>
         <div class="menu-note"><b>The printed menu at the counter</b> lists 74 dishes with prices in taka — biryani, bhorta, fish, dal-rice, juices and falooda. Ask at the counter, or call the branch.</div>
         <img src="assets/ta-printed-menu-card.jpg" alt="Panshi's real printed menu card with prices in taka" loading="lazy" style="margin-top:28px;height:520px;object-fit:cover;object-position:top center">
         <p class="caption"><b>Above —</b> The restaurant's own printed menu card, Jallarpar Road, Zindabazar.</p>
@@ -396,7 +466,7 @@ footer a:hover{color:#fff}
         <div class="eyebrow">Find us</div>
         <h2>Seven restaurants,<br>one <em>table.</em></h2>
       </div>
-      <p>Every branch serves the same counter, the same way. Dine-in and takeaway at all locations. Hours vary by branch — call ahead for large groups.</p>
+      <p>Every branch serves the same counter, the same way. Dine-in and takeaway at all locations. Hours vary by branch.</p>
     </div>
     <div class="branch-list">
       <div class="branch-row">
@@ -446,7 +516,7 @@ footer a:hover{color:#fff}
       <div class="big-label">Google reviews</div>
     </div>
     <div class="reviews-copy">
-      <p><b>Sylhet's most reviewed table.</b> Ranked the top restaurant in Sylhet City on TripAdvisor, with table service, reservations and takeout.</p>
+      <p><b>Sylhet's most reviewed table.</b> Ranked the top restaurant in Sylhet City on TripAdvisor, with table service and takeout.</p>
       <p class="fine">No quotes invented here — the numbers above are the real public record.</p>
     </div>
   </div>
@@ -481,13 +551,12 @@ footer a:hover{color:#fff}
         </div>
       </div>
     </div>
-    <div class="reserve-panel">
-      <div class="eyebrow">Reserve a table</div>
-      <h3>Family dinner, tour group, <em>cricket-match crowd.</em></h3>
-      <p>Planning a big table? Call the branch directly and it is yours.</p>
-      <a class="phone" href="tel:+8801761152939">+880 1761-152939</a>
+    <div class="counter-panel">
+      <div class="eyebrow">The flagship counter</div>
+      <h3>Zindabazar, from 4 <em>in the morning.</em></h3>
+      <p>The counter opens at 4:00 AM and runs till 1:00 AM — biryani at dawn, duck curry at lunch, nehari all day. Seven branches, one counter, the same food the same way.</p>
       <a class="quiet-link" href="#branches">See all branches →</a>
-      <small>Demo concept — reservations on the real site will book online.</small>
+      <small>Demo concept — this page shows what a premium Panshi website could look like.</small>
     </div>
   </div>
 </section>
