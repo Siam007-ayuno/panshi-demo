@@ -52,7 +52,7 @@ nav a:hover{color:var(--ink);border-bottom-color:var(--gold)}
 
 /* hero — full-bleed real food photo, flat dark overlay, no gradient */
 .hero{position:relative;background:var(--green-2);color:#fff;min-height:88vh;display:flex;align-items:flex-end}
-.hero img.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 68%}
+.hero img.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%}
 .hero-scrim{position:absolute;inset:0;background:rgba(11,19,14,.52)}
 .hero-content{position:relative;width:100%;padding:0 0 72px}
 .hero-eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-soft);font-weight:600}
@@ -202,6 +202,10 @@ footer a:hover{color:#fff}
   .counter-panel{padding:34px 28px}
 }
 @media (max-width:560px){
+  .hero{display:flex;flex-direction:column;min-height:0}
+  .hero img.hero-photo{position:relative;width:100%;height:auto}
+  .hero-scrim{display:none}
+  .hero-content{padding:34px 0 46px}
   .hero h1{font-size:44px}
   .hero p{font-size:16px}
   .hero-meta span{font-size:11px;padding:0 10px}
@@ -240,7 +244,7 @@ footer a:hover{color:#fff}
 </header>
 
 <section class="hero">
-  <img class="hero-photo" src="assets/hero-table-spread.jpg" alt="A table spread at Panshi — naan, curries and chutneys on Panshi's own plates">
+  <img class="hero-photo" src="assets/hero-exterior.jpg" alt="Panshi Restaurant, Zindabazar — the flagship building with the big PANSHI RESTAURANT sign">
   <div class="hero-scrim"></div>
   <div class="hero-content">
     <div class="wrap">
